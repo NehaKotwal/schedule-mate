@@ -263,3 +263,7 @@ Login: student@uw.edu / password
 
 Master's in Computer Science @ University of Washington
 [GitHub](https://github.com/NehaKotwal) | [LinkedIn](https://www.linkedin.com/in/neha-kotwal-010794135/)
+
+---
+
+Made with ❤️ by Neha Kotwal
